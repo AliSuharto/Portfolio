@@ -1,7 +1,7 @@
 // Add projects here. All text pairs are [French, English]. Empty URLs stay hidden.
 window.siteConfig = {
   github: "https://github.com/AliSuharto",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/suharto-ali/",
   formEndpoint: "",
   cvAvailable: true,
 };
@@ -47,7 +47,14 @@ window.projects = [
       "Tableau de bord principal",
       "Main dashboard"
     ],
-  }
+  },
+   {
+    src: "assets/img/mobile.jpeg",
+    alt: [
+      "App mobile",
+      "App mobile"
+    ],
+  },
     ],
   },
   {
@@ -64,7 +71,7 @@ window.projects = [
       "Automatisation des cartes étudiantes, cartes de bibliothèque et certificats de scolarité.",
       "Automated student cards, library cards and enrolment certificates.",
     ],
-    tags: ["Python", "QR codes"],
+    tags: ["Python"],
     problem: [
       "Automatiser la production et faciliter la vérification des documents étudiants.",
       "Automate document production and simplify verification.",
@@ -84,7 +91,14 @@ window.projects = [
     stack: ["Python, QR codes", "Python, QR codes"],
     code: "",
     demo: "",
-    images: [],
+    images: [
+    src: "assets/img/qrscan.avif",
+    alt: [
+      "Illustration",
+      "Illustration"
+      
+    ],
+    ],
   },
   {
     id: "mail",
@@ -120,7 +134,14 @@ window.projects = [
     ],
     code: "",
     demo: "",
-    images: [],
+    images: [
+    src: "assets/img/mail.png",
+    alt: [
+      "Illustration",
+      "Illustration"
+      
+    ],
+    ],
   },
   {
     id: "forum",
@@ -147,8 +168,8 @@ window.projects = [
       "Authentication, user management, CRUD operations and database.",
     ],
     result: [
-      "Forum interactif ; détails de validation [à compléter].",
-      "Interactive forum; validation details [to complete].",
+      "Forum interactif ;",
+      "Interactive forum;",
     ],
     stack: [
       "Web, CRUD, base de données ; PHP, MySQL.",
@@ -157,7 +178,14 @@ window.projects = [
     code: "",
     demo: "",
     images: [
-        
+        {
+    src: "assets/img/php.webp",
+    alt: [
+      "Illustration",
+      "Illustration"
+      
+    ],
+  }
     ],
   },
   {
@@ -185,8 +213,8 @@ window.projects = [
       "Proteus simulation and Arduino Uno implementation.",
     ],
     result: [
-      "Système réalisé ; performances mesurées [à compléter].",
-      "System implemented; measured performance [to complete].",
+      "Système réalisé ;",
+      "System implemented;",
     ],
     stack: ["Proteus, Arduino Uno", "Proteus, Arduino Uno"],
     code: "",
