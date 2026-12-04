@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ali Rueff Suharto — Ingénieur & développeur full-stack</title>
+    <meta name="description"
+        content="Portfolio d’Ali Rueff Suharto, ingénieur en télécommunications et réseaux et développeur full-stack à Antsiranana.">
+    <meta property="og:title" content="Ali Rueff Suharto — Portfolio">
+    <meta property="og:description"
+        content="Développement logiciel, réseaux et réalisations professionnelles et académiques.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <script defer src="data/projects.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main" data-t="skip">Aller au contenu</a>
+    <header>
+        <div class="navwrap"><a class="brand" href="#top" aria-label="Ali Rueff Suharto">AR<span>.</span></a>
+            <nav id="nav" aria-label="Navigation"><a href="#about" data-t="about">À propos</a><a href="#career"
+                    data-t="career">Parcours</a><a href="#projects" data-t="projects">Projets</a><a href="#skills"
+                    data-t="skills">Compétences</a><a href="#contact" data-t="contact">Contact</a></nav>
+            <div class="controls"><button id="language" aria-label="Switch language">EN</button><button id="theme"
+                    aria-label="Changer de thème"><svg viewBox="0 0 24 24">
+                        <path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z" />
+                    </svg></button><button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg
+                        viewBox="0 0 24 24">
+                        <path d="M3 6h18M3 12h18M3 18h18" />
+                    </svg></button></div>
+        </div>
+    </header>
+    <main id="main">
+        <section id="top" class="hero">
+            <p class="eyebrow" data-t="heroLabel">PORTFOLIO / INGÉNIERIE & DÉVELOPPEMENT</p>
+            <h1>ANDRIAMANDIGNY<br>Ali Rueff Suharto<span>.</span></h1>
+            <p class="role" data-t="role">Ingénieur en Télécommunications et Réseaux, développeur full-stack</p>
+            <p class="intro" data-t="intro">Je conçois et déploie des systèmes numériques utilisés sur le terrain : de
+                l’analyse du besoin à la mise en production.</p>
+            <p class="location">Antsiranana (Diego Suarez), Madagascar</p>
+            <div class="actions"><a class="primary" href="#projects" data-t="see">Voir mes réalisations →</a><a
+                    class="button" id="cv" href="assets/cv/CV.pdf" download data-t="cv">Télécharger mon CV</a></div>
+            <p class="social" data-social></p>
+        </section>
+        <section id="about">
+            <p class="eyebrow">01 / <span data-t="about">À propos</span></p>
+            <h2 data-t="aboutTitle">Du logiciel aux systèmes.</h2>
+            <div class="aboutcopy">
+                <p data-t="bio1"></p>
+                <p data-t="bio2"></p>
+            </div>
+            <div class="stats" id="stats"></div>
+        </section>
+        <section id="projects">
+            <p class="eyebrow">02 / <span data-t="projects">Projets</span></p>
+            <h2 data-t="projectTitle">Mes réalisations.</h2>
+            <p data-t="projectIntro">Applications métier, développement web, réseaux et électronique.</p>
+            <div id="filters" class="filters" role="group" aria-label="Filtres"></div>
+            <p id="count" class="mono" aria-live="polite"></p>
+            <div id="cards" class="cards"></div>
+        </section>
+        <section id="career">
+            <p class="eyebrow">03 / <span data-t="career">Parcours</span></p>
+            <h2 data-t="careerTitle">Expériences & formation.</h2>
+            <div id="timeline" class="timeline"></div>
+        </section>
+        <section id="skills">
+            <p class="eyebrow">04 / <span data-t="skills">Compétences</span></p>
+            <h2 data-t="skillTitle">Mon environnement technique.</h2>
+            <div id="skillgrid" class="skillgrid"></div>
+            <div id="extras"></div>
+        </section>
+        <section id="contact">
+            <p class="eyebrow">05 / <span data-t="contact">Contact</span></p>
+            <h2 data-t="contactTitle">Échangeons sur votre projet.</h2>
+            <div class="contactgrid">
+                <div>
+                    <p><svg viewBox="0 0 24 24">
+                            <rect x="3" y="5" width="18" height="14" />
+                            <path d="m3 5 9 8 9-8" />
+                        </svg> <a href="mailto:alialisuharto@gmail.com">alialisuharto@gmail.com</a></p>
+                    <p><svg viewBox="0 0 24 24">
+                            <path d="M4 3h5l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v5C10 23 1 14 4 3Z" />
+                        </svg> <a href="tel:+261324953239">+261 32 49 532 39</a></p>
+                    <p><svg viewBox="0 0 24 24">
+                            <path d="M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0Z" />
+                            <circle cx="12" cy="9" r="2" />
+                        </svg> Antsiranana, Madagascar</p>
+                    <p data-social></p>
+                </div>
+                <form id="form" novalidate><label for="name" data-t="name">Nom</label><input id="name" name="name"
+                        required autocomplete="name"><label for="email" data-t="email">Email</label><input id="email"
+                        name="email" type="email" required autocomplete="email"><label for="message"
+                        data-t="message">Message</label><textarea id="message" name="message" rows="5"
+                        required></textarea><button class="primary" type="submit" data-t="send">Ouvrir mon logiciel de
+                        messagerie</button>
+                    <p id="status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer><span>© <span id="year">2026</span> Ali Rueff Suharto</span><a href="#top" data-t="back">Retour en haut
+            ↑</a></footer>
+    <dialog id="detail" aria-labelledby="detailTitle">
+        <div class="dialoghead"><span class="eyebrow" data-t="case">FICHE PROJET</span><button id="close"
+                aria-label="Fermer">×</button></div>
+        <div id="detailBody"></div>
+    </dialog><noscript>Activez JavaScript pour consulter les réalisations et les traductions.</noscript>
+</body>
+
+</html>
