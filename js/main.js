@@ -458,50 +458,120 @@ $("#cv").onclick = (e) => {
     );
   }
 };
+
 $("#form").addEventListener("submit", async (e) => {
   e.preventDefault();
+
+  const form = e.target;
   const fields = [$("#name"), $("#email"), $("#message")];
+  const status = $("#status");
+  const submitButton = form.querySelector('button[type="submit"]');
+
   let first = null;
+
+  // Validation des champs
   fields.forEach((f) => {
     const valid = f.value.trim() && f.checkValidity();
+
     f.setAttribute("aria-invalid", String(!valid));
+
     if (!valid && !first) first = f;
   });
-  const status = $("#status");
+
   if (first) {
     status.textContent = lang
       ? "Please complete all fields with a valid email."
       : "Veuillez renseigner tous les champs avec une adresse email valide.";
+
+    status.style.color = "#DC2626";
+
     first.focus();
     return;
   }
-  const [name, email, message] = fields.map((f) => f.value.trim());
+
+  const [name, email, message] = fields.map((f) =>
+    f.value.trim()
+  );
+
+  // Envoi avec Formspree
   if (siteConfig.formEndpoint) {
+
+    submitButton.disabled = true;
+
+    submitButton.textContent = lang
+      ? "Sending..."
+      : "Envoi en cours...";
+
+    status.textContent = lang
+      ? "Sending your message..."
+      : "Envoi de votre message...";
+
+    status.style.color = "";
+
     try {
+
       const res = await fetch(siteConfig.formEndpoint, {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: new FormData(e.target),
+        headers: {
+          Accept: "application/json",
+        },
+        body: new FormData(form),
       });
-      if (!res.ok) throw Error();
-      status.textContent = lang ? "Message sent." : "Message envoyé.";
-      e.target.reset();
-    } catch {
+
+      if (!res.ok) {
+        throw new Error("HTTP " + res.status);
+      }
+
+      // Succès
       status.textContent = lang
-        ? "Sending failed. Please use the email link."
-        : "Échec de l’envoi. Utilisez le lien email.";
+        ? "Your message has been sent successfully!"
+        : "Votre message a été envoyé avec succès !";
+
+      status.style.color = "#16A34A";
+
+      form.reset();
+
+    } catch (error) {
+
+      // Erreur
+      console.error("Formspree:", error);
+
+      status.textContent = lang
+        ? "Sending failed. Please try again or use the email link."
+        : "Échec de l’envoi. Réessayez ou utilisez le lien email.";
+
+      status.style.color = "#DC2626";
+
+    } finally {
+
+      // Réactivation du bouton
+      submitButton.disabled = false;
+
+      submitButton.textContent = lang
+        ? "Send message"
+        : "Envoyer le message";
+
     }
+
   } else {
+
+    // Solution de secours : mailto
     status.textContent = lang
-      ? "Your email app will open. Send the message there."
-      : "Votre logiciel de messagerie va s’ouvrir. Envoyez le message depuis celui-ci.";
+      ? "Your email app will open."
+      : "Votre logiciel de messagerie va s’ouvrir.";
+
+    status.style.color = "";
+
     location.href =
       "mailto:alialisuharto@gmail.com?subject=" +
       encodeURIComponent("Portfolio — " + name) +
       "&body=" +
-      encodeURIComponent(name + "\n" + email + "\n\n" + message);
+      encodeURIComponent(
+        name + "\n" + email + "\n\n" + message
+      );
   }
 });
+
 $$("#form input,#form textarea").forEach((f) =>
   f.addEventListener("input", () => f.removeAttribute("aria-invalid")),
 );

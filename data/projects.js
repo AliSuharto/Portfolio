@@ -2,7 +2,7 @@
 window.siteConfig = {
   github: "https://github.com/AliSuharto",
   linkedin: "https://www.linkedin.com/in/suharto-ali/",
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/mnpvagqa",
   cvAvailable: true,
 };
 window.projects = [
