@@ -127,7 +127,7 @@ window.projects = [
       "Postfix, Dovecot and Roundcube, TLS/SSL security and Docker containers.",
     ],
     result: [
-      "Installation et configuration automatisées ;",
+      "Installation et configuration automatisées;",
       "Automated installation and configuration;",
     ],
     stack: [
