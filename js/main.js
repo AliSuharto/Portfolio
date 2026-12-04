@@ -323,8 +323,8 @@ function renderSkills() {
     el(
       "p",
       lang
-        ? "French: fluent (DALF C2) · English: intermediate, improving"
-        : "Français : courant (DALF C2) · Anglais : intermédiaire, en progression",
+        ? "French: fluent  · English: intermediate, improving"
+        : "Français : courant  · Anglais : intermédiaire, en progression",
     ),
     el("h3", lang ? "Interests" : "Centres d’intérêt"),
     el(

@@ -92,12 +92,14 @@ window.projects = [
     code: "",
     demo: "",
     images: [
+      {
     src: "assets/img/qrscan.avif",
     alt: [
       "Illustration",
       "Illustration"
       
     ],
+  }
     ],
   },
   {
@@ -135,12 +137,14 @@ window.projects = [
     code: "",
     demo: "",
     images: [
+      {
     src: "assets/img/mail.png",
     alt: [
       "Illustration",
       "Illustration"
       
     ],
+  }
     ],
   },
   {
